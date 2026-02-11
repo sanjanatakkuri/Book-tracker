@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/books.css') }}">
+{% endblock %}
+
+{% block content %}
+<h2>All Books</h2>
+{% for book in books %}
+<div class="book-card">
+    <h3>{{ book[1] }} by {{ book[2] }}</h3>
+    <p>Status: {{ book[3] }}</p>
+    <a href="{{ url_for('update_book_page', book_id=book[0]) }}">Edit</a> |
+    <a href="{{ url_for('delete_book_page', book_id=book[0]) }}">Delete</a>
+</div>
+{% else %}
+<p>No books added yet.</p>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,29 @@
+/* settings.css */
+h2 {
+    text-align: center;
+    color: #4CAF50;
+    margin-bottom: 20px;
+}
+
+.settings-form {
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.settings-form label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+.settings-form input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.settings-form button {
+    width: 100%;
+    padding: 10px;
+}

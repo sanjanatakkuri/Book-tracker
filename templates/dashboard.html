@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+<h2>Dashboard</h2>
+<div class="stats">
+    <div class="stat-card">
+        Total<br>{{ total }}
+    </div>
+    <div class="stat-card">
+        Read<br>{{ read }}
+    </div>
+    <div class="stat-card">
+        Unread<br>{{ unread }}
+    </div>
+</div>
+{% endblock %}

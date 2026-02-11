@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/add_book.css') }}">
+{% endblock %}
+
+{% block content %}
+<h1>Add New Book</h1>
+
+<form method="POST" action="{{ url_for('add_book_page') }}">
+    <label>Title:</label><br>
+    <input type="text" name="title" required><br><br>
+
+    <label>Author:</label><br>
+    <input type="text" name="author" required><br><br>
+
+    <label>Status:</label><br>
+    <select name="status">
+        <option value="Unread">Unread</option>
+        <option value="Read">Read</option>
+    </select><br><br>
+
+    <input type="submit" value="Add Book">
+</form>
+{% endblock %}

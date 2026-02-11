@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/update_book.css') }}">
+{% endblock %}
+
+{% block content %}
+<h2>Update Book</h2>
+<form method="POST">
+    <label>Title:</label>
+    <input type="text" name="title" value="{{ book[1] }}" required>
+
+    <label>Author:</label>
+    <input type="text" name="author" value="{{ book[2] }}">
+
+    <label>Status:</label>
+    <select name="status">
+        <option value="Unread" {% if book[3]=='Unread' %}selected{% endif %}>Unread</option>
+        <option value="Read" {% if book[3]=='Read' %}selected{% endif %}>Read</option>
+    </select>
+
+    <button type="submit">Update Book</button>
+</form>
+{% endblock %}

@@ -1,0 +1,24 @@
+/* books.css */
+h2 {
+    color: #4CAF50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.book-card {
+    background-color: #e8f5e9;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #4CAF50;
+    border-radius: 5px;
+}
+
+.book-card a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.book-card a:hover {
+    color: #4CAF50;
+}

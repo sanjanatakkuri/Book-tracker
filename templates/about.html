@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+<h2>About Book Tracker</h2>
+<p>This app helps you track your books, manage your reading status, and view your progress. Built with Flask and Python.</p>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/base.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+<h1>Welcome to Book Tracker!</h1>
+<p>Track your books, see your reading progress, and manage your library easily.</p>
+{% endblock %}
